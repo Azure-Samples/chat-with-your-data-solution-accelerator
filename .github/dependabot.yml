@@ -18,8 +18,8 @@ updates:
         patterns:
           - "*"
 
-  # Grouped Python dependencies
-  - package-ecosystem: "pip"
+  # Grouped Python dependencies (pyproject.toml and uv.lock; "pip" does not update uv.lock)
+  - package-ecosystem: "uv"
     directory: "/"
     schedule:
       interval: "monthly"
