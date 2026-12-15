@@ -144,7 +144,7 @@ Select one of the following options to set up your deployment environment:
   - [Bicep](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-bicep)
   - [Pylance](https://marketplace.visualstudio.com/items?itemName=ms-python.vscode-pylance)
   - [Python](https://marketplace.visualstudio.com/items?itemName=ms-python.python)
-- [Python 3.11](https://www.python.org/downloads/release/python-3119/)
+- [Python 3.11.5](https://www.python.org/downloads/release/python-3115/)
 - [Node.js LTS](https://nodejs.org/en)
 - [Azure Developer CLI](https://learn.microsoft.com/azure/developer/azure-developer-cli/install-azd) (v1.18.0+, not v1.23.9)
 - [Azure CLI](https://learn.microsoft.com/cli/azure/install-azure-cli) (v2.87.0+ required for post-deployment scripts)
@@ -172,7 +172,7 @@ Select one of the following options to set up your deployment environment:
 5. Select the Python interpreter in VS Code:
    - Open the command palette (`Ctrl+Shift+P`)
    - Type `Python: Select Interpreter`
-   - Select the Python 3.11 environment created by `uv`
+   - Select the Python 3.11.5 environment created by `uv`
 6. Proceed to [Step 3: Configure Deployment Settings](#step-3-configure-deployment-settings)
 
 **PowerShell users:** If you encounter script execution issues, run:
