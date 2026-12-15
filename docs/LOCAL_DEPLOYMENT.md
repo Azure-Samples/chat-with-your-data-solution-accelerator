@@ -29,7 +29,7 @@
   - [Bicep](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-bicep)
   - [Pylance](https://marketplace.visualstudio.com/items?itemName=ms-python.vscode-pylance)
   - [Python](https://marketplace.visualstudio.com/items?itemName=ms-python.python)
-- [Python 3.11](https://www.python.org/downloads/release/python-3119/)
+- [Python 3.11.5](https://www.python.org/downloads/release/python-3115/)
 - [Node.js LTS](https://nodejs.org/en)
 - [Azure Developer CLI](https://learn.microsoft.com/en-us/azure/developer/azure-developer-cli/install-azd) <small>(v1.18.0+)</small>
 - [Azure CLI](https://learn.microsoft.com/en-us/cli/azure/install-azure-cli) <small>(v2.87.0+ required for post-deployment scripts)</small>
@@ -54,7 +54,7 @@
 
     - Open the command palette (`Ctrl+Shift+P` or `Cmd+Shift+P`).
     - Type `Python: Select Interpreter`.
-    - Select the Python 3.11 environment created by `uv`.
+    - Select the Python 3.11.5 environment created by `uv`.
 6. Proceed to [Step 3: Configure Azure Resources](#step-3-configure-deployment-settings)
 
 **PowerShell Users:** If you encounter script execution issues, run:
