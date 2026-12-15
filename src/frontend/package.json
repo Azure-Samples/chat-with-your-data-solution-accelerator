@@ -17,7 +17,7 @@
     "react": "^19.2.7",
     "react-dom": "^19.2.7",
     "react-markdown": "^10.1.0",
-    "react-router": "8.3.0",
+    "react-router": "8.5.1",
     "remark-gfm": "^4.0.1",
     "remark-supersub": "^1.0.0"
   },
